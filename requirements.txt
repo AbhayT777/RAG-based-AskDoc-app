@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+pypdf
+docx2txt
+unstructured
+python-multipart
+python-dotenv
+pydantic
+requests
